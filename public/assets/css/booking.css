@@ -1,0 +1,208 @@
+/*==================================================
+    BOOKING PAGE
+==================================================*/
+
+.booking-card{
+    background:#fff;
+    border-radius:20px;
+    padding:45px;
+    box-shadow:0 15px 50px rgba(0,0,0,.08);
+}
+
+.booking-section:not(:last-child){
+    margin-bottom:45px;
+}
+
+.booking-section h3{
+    font-size:30px;
+    font-weight:700;
+    color:#111;
+    margin-bottom:30px;
+    padding-bottom:12px;
+    border-bottom:2px solid #e8e8e8;
+    font-family:var(--heading-font);
+}
+
+/*==================================================
+    GRID
+==================================================*/
+
+.booking-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.full-width{
+    grid-column:1/-1;
+}
+
+.two-column{
+    grid-column:span 2;
+}
+
+/*==================================================
+    LABELS
+==================================================*/
+
+.form-group label{
+    font-size:14px;
+    font-weight:600;
+    color:#333;
+    margin-bottom:10px;
+}
+
+/*==================================================
+    INPUTS
+==================================================*/
+
+.form-control{
+    width:100%;
+    height:52px;
+    border:1px solid #d9d9d9;
+    border-radius:10px;
+    padding:0 18px;
+    background:#fff;
+    transition:.3s;
+    outline:none;
+}
+
+textarea.form-control{
+    height:120px;
+    padding:15px 18px;
+    resize:none;
+}
+
+.form-control:focus{
+    border-color:#c69512;
+    box-shadow:0 0 0 4px rgba(198,149,18,.12);
+}
+
+/*==================================================
+    FILE INPUT
+==================================================*/
+
+input[type=file].form-control{
+    padding:12px;
+    height:auto;
+}
+
+/*==================================================
+    RADIO
+==================================================*/
+
+.radio-group{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    height:52px;
+}
+
+.radio-group label{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin:0;
+    font-weight:500;
+    cursor:pointer;
+}
+
+/*==================================================
+    FOOTER
+==================================================*/
+
+.booking-footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:25px;
+    margin-top:10px;
+}
+
+.checkbox{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:14px;
+    margin:0;
+}
+
+.checkbox a{
+    color:#c69512;
+    font-weight:600;
+}
+
+.booking-btn{
+    background:#111;
+    color:#fff;
+    border:none;
+    padding:16px 38px;
+    border-radius:40px;
+    font-size:15px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.booking-btn:hover{
+    background:#c69512;
+    color:#fff;
+}
+
+/*==================================================
+    RESPONSIVE
+==================================================*/
+
+@media(max-width:992px){
+
+    .booking-card{
+        padding:35px;
+    }
+
+    .booking-grid{
+        grid-template-columns:1fr;
+    }
+
+    .two-column{
+        grid-column:auto;
+    }
+
+    .full-width{
+        grid-column:auto;
+    }
+
+    .booking-footer{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .booking-btn{
+        width:100%;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .booking-card{
+        padding:20px;
+        border-radius:15px;
+    }
+
+    .booking-section h3{
+        font-size:24px;
+    }
+
+    .radio-group{
+        flex-direction:column;
+        align-items:flex-start;
+        height:auto;
+        gap:10px;
+    }
+
+}

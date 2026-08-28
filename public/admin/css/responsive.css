@@ -1,0 +1,66 @@
+@media(max-width:991px){
+
+.sidebar{
+
+left:-270px;
+
+}
+
+.sidebar.active{
+
+left:0;
+
+}
+
+.main{
+
+margin-left:0;
+
+width:100%;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.page{
+
+padding:15px;
+
+}
+
+.dashboard-card{
+
+margin-bottom:20px;
+
+}
+
+}
+@media(max-width:768px){
+
+    .topbar{
+
+        padding:0 15px;
+
+    }
+
+    .topbar h4{
+
+        font-size:18px;
+
+    }
+
+    .topbar .form-control{
+
+        display:none;
+
+    }
+
+    .topbar .input-group-text{
+
+        display:none;
+
+    }
+
+}
